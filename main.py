@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-ENTRY = "Database Deleted Itself (it read the roadmap and chose peace)"
+ENTRY = "Deploy Ate Production (the rollback is also in the meeting about the rollback)"
 
 
 def main():
